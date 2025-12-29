@@ -1,0 +1,15 @@
+  
+
+n=int(input(
+    "enter the number : "))
+if n%2==0:
+     print('even')
+else: 
+     print('odd')  
+
+
+a=int(input('enter the first no :'))
+b=int(input('enter the second no :'))
+c=int(input('enter the third no :'))
+
+print("greatest no is :", max(a,b,c))
